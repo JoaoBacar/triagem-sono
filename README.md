@@ -103,5 +103,5 @@ A política completa está em [`SECURITY.md`](SECURITY.md).
 
 ## Equipe
 
-João Bacar Baldé 
+João Bacar Baldé  e 
 Jurpinho Juca Soares
